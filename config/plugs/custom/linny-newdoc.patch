@@ -1,0 +1,11 @@
+--- a/plugin/linny.vim
++++ b/plugin/linny.vim
+@@ -17,7 +17,7 @@
+ "----------------------------------------------------------------------
+ " DEFINED COMMANDS
+ "----------------------------------------------------------------------
+-command! -nargs=+ LinnyNewDoc :if linny#require_init() | call linny_menu_documents#new_in_leaf(<f-args>) | endif
++command! -nargs=+ LinnyNewDoc :if linny#require_init() | call luaeval("require('linny.menu.documents').new_in_leaf(_A)", join([<f-args>], ' ')) | endif
+ 
+ command! LinnyStart :if linny#require_init() | call linny_menu#start() | endif
+ 

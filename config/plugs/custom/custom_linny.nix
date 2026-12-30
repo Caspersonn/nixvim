@@ -5,9 +5,10 @@
       src = pkgs.fetchFromGitHub {
         owner = "linden-project";
         repo = "linny.vim";
-        rev = "40673dc93aac5a33247fae631d9f27d348870c11";
-        hash = "sha256-PKu/fPOV9pxwygWkSQRh2jJQWXFIMZFQFXddRRdBG+c=";
+        rev = "ff78fbee5e956f3e4dd19dbc6b77d1d511c571cb";
+        hash = "sha256-ADU3NRghoTBqn3jBDNR0GqGc4PYUjGP3TYINMsDzWso=";
       };
+      patches = [ ./linny-newdoc.patch ];
     })
   ];
 
